@@ -46,6 +46,8 @@
     "title": "Contact Us",
     "email": "Email",
     "emailAddress": "support@furry.sarl",
+    "report": "Complaint",
+    "reportEmail": "abuse@furry.sarl",
     "social": "Social Media"
   },
   "footer": {

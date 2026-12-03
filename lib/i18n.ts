@@ -37,6 +37,8 @@ export interface Messages {
     title: string;
     email: string;
     emailAddress: string;
+    report: string;
+    reportEmail: string;
     social: string;
   };
   footer: {

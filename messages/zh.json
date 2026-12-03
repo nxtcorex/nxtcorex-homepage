@@ -46,6 +46,8 @@
     "title": "联系方式",
     "email": "邮箱",
     "emailAddress": "support@furry.sarl",
+    "report": "投诉",
+    "reportEmail": "abuse@furry.sarl",
     "social": "社交媒体"
   },
   "footer": {

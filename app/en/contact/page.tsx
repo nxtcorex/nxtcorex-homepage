@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Github, Mail } from "lucide-react";
+import { Flag, Github, Mail } from "lucide-react";
 import { getMessages } from "@/lib/i18n";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -35,6 +35,23 @@ export default async function EnglishContactPage() {
                 className="text-sm text-primary underline-offset-4 hover:underline"
               >
                 {messages.contact.emailAddress}
+              </a>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Flag className="h-4 w-4 text-muted-foreground" />
+                {messages.contact.report}
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <a
+                href={`mailto:${messages.contact.reportEmail}`}
+                className="text-sm text-primary underline-offset-4 hover:underline"
+              >
+                {messages.contact.reportEmail}
               </a>
             </CardContent>
           </Card>
